@@ -1,0 +1,6 @@
+{
+  "required": [
+    "chest_xray/train/",
+    "chest_xray/test/"
+  ]
+}
